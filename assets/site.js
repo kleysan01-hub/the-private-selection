@@ -4,11 +4,11 @@ const CONTACT_ROUTE_CONFIGURED = false;
 const images = {
   fairways: 'https://drive.google.com/thumbnail?id=1ll721ekswCXp0EFcCUQaiSbPWXLTalb9&sz=s4000',
   hillcrest: 'https://drive.google.com/thumbnail?id=1klaS3uXSHsG3CpnfJ8PGYwlesKLRtGJ3&sz=s4000',
-  orangeLake: 'https://drive.google.com/thumbnail?id=1p_Y-vt_wGzqTEghBBgSCSKsXhoF2s-yP&sz=s4000',
+  orangeLake: 'assets/images/orange-lake/front-exterior.jpg',
   sixSenses: 'https://drive.google.com/thumbnail?id=1SlNxYRySpTpMD50-RDQK_43zr72qYn0K&sz=s4000',
   royalAtlantis: 'https://drive.google.com/thumbnail?id=1sEQXDofXUlQJM9T7QCH3KXpK2cUOjfcZ&sz=s4000',
   bluewaters: 'https://drive.google.com/thumbnail?id=1rSSezcUw1ZOGZrh7NCx9NIRukpLFYVFy&sz=s4000',
-  edenHouse: 'https://drive.google.com/thumbnail?id=1nHgn545vpU9nM4doH2oKgHv0rRcjHaTL&sz=s4000'
+  edenHouse: 'assets/images/eden-house/canal-view.jpg'
 };
 
 const properties = [
@@ -38,7 +38,7 @@ const properties = [
     priceNote:'Specific Modern Type 04 listing supplied by TPS. The availability sheet also contains a separate Hillcrest entry at a different price; reconfirm before launch.'
   },
   {
-    slug:'orange-lake', name:'Orange Lake', area:'Jumeirah Golf Estates', type:'Villa', beds:'7 bedrooms',
+    slug:'orange-lake', name:'Orange Lake', area:'Jumeirah Golf Estates', type:'Villa', beds:'7 bedrooms', gallery:['assets/images/orange-lake/exterior-pool.jpg','assets/images/orange-lake/pergola.jpg','assets/images/orange-lake/garden.jpg'],
     price:'AED 19.9M', size:'8,600 sqft BUA', plot:'10,900 sqft plot', view:'Golf course & lake',
     image:images.orangeLake, imageAlt:'Orange Lake villa, Jumeirah Golf Estates',
     status:'For sale', tag:'Distress opportunity',
@@ -74,7 +74,7 @@ const properties = [
     priceNote:'Price and area are based on the TPS availability sheet updated 23 December 2026.'
   },
   {
-    slug:'eden-house-the-canal', name:'Eden House The Canal', area:'Water Canal', type:'Villa', beds:'3 bedrooms',
+    slug:'eden-house-the-canal', name:'Eden House The Canal', area:'Water Canal', type:'Villa', beds:'3 bedrooms', gallery:['assets/images/eden-house/pool-courtyard.jpg','assets/images/eden-house/pool-corridor.jpg'],
     price:'AED 38M', size:'4,617.72 sqft', plot:'', view:'Canal view',
     image:images.edenHouse, imageAlt:'Eden House The Canal, Dubai',
     status:'Ready to move in', tag:'Canal-side living',
@@ -229,7 +229,7 @@ function articleText(a,key){
 }
 function articleCard(a,lead){
   return '<article class="journal-card reveal">'+
-    '<a class="journal-image" href="#/journal/'+a.slug+'"><img src="'+a.image+'" alt="" loading="lazy" onerror="this.style.display=\\'none\\';this.parentElement.classList.add(\\'image-placeholder\\')"></a>'+
+    '<a class="journal-image" href="#/journal/'+a.slug+'"><img src="'+a.image+'" alt="" loading="lazy" onerror="this.style.display=\'none\';this.parentElement.classList.add(\'image-placeholder\')"></a>'+
     '<div class="eyebrow">'+escapeHtml(articleText(a,'category'))+'</div>'+
     '<h3><a href="#/journal/'+a.slug+'">'+escapeHtml(articleText(a,'title'))+'</a></h3>'+
     '<p>'+escapeHtml(articleText(a,'excerpt'))+'</p>'+
@@ -288,6 +288,7 @@ function propertyDetail(slug){
   if(p.brochure)links.push('<a class="text-link" href="'+p.brochure+'" target="_blank" rel="noopener noreferrer">'+t('detail.brochure')+'</a>');
   if(p.floorplan)links.push('<a class="text-link" href="'+p.floorplan+'" target="_blank" rel="noopener noreferrer">'+t('detail.floorplan')+'</a>');
   return '<section class="detail-hero"><div class="shell"><div class="detail-crumb"><a href="#/collection">The collection</a> / '+escapeHtml(p.area)+'</div><div class="detail-layout"><div class="detail-image"><img src="'+p.image+'" alt="'+escapeHtml(p.imageAlt)+'" onerror="this.style.display=\'none\';this.parentElement.classList.add(\'image-placeholder\')"></div><div class="detail-copy"><div class="property-meta"><span>'+escapeHtml(p.status)+'</span><span class="dot"></span><span>'+escapeHtml(p.tag)+'</span></div><h1 class="display">'+escapeHtml(p.name)+'</h1><div class="property-location">'+escapeHtml(p.area)+'</div><p class="standfirst">'+escapeHtml(p.summary)+'</p><div class="detail-price">'+escapeHtml(p.price)+'</div><div class="detail-specs">'+specs.map(s=>'<div class="detail-spec"><span class="label">'+escapeHtml(s[0])+'</span><span class="value">'+escapeHtml(s[1])+'</span></div>').join('')+'</div><div class="detail-actions"><a class="text-link" href="#contact" data-scroll-contact="true">'+t('detail.enquire')+'</a></div><p class="detail-note">'+escapeHtml(p.priceNote||'')+'</p></div></div></div></section>'+
+  (p.gallery&&p.gallery.length?'<section class="shell property-gallery"><div class="eyebrow">A closer look</div><div class="property-gallery-grid">'+p.gallery.map(src=>'<img src="'+escapeHtml(src)+'" alt="'+escapeHtml(p.name)+'" loading="lazy">').join('')+'</div></section>':'')+
   '<section class="shell detail-body"><div><div class="kicker eyebrow">'+t('detail.overview')+'</div><h2 class="display">'+escapeHtml(p.name)+'</h2><p>'+escapeHtml(p.description)+'</p><a class="text-link" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.map)+'" target="_blank" rel="noopener noreferrer">'+t('detail.map')+'</a></div><div><div class="kicker eyebrow">'+t('detail.features')+'</div><ul class="feature-list">'+p.features.map(f=>'<li>'+escapeHtml(f)+'</li>').join('')+'</ul><div class="detail-actions">'+links.join('')+'</div><p class="detail-note">'+t('detail.disclaimer')+'</p></div></section>'+contactSection();
 }
 function journalPage(){
@@ -300,7 +301,7 @@ function articlePage(slug){
   const title=articleText(a,'title');
   const excerpt=articleText(a,'excerpt');
   const body=articleText(a,'body');
-  return '<article class="shell article-page"><div class="detail-crumb"><a href="#/journal">'+t('article.back')+'</a> / '+escapeHtml(category)+'</div><div class="kicker eyebrow">'+escapeHtml(category)+'</div><h1 class="display">'+escapeHtml(title)+'</h1><p class="article-lead">'+escapeHtml(excerpt)+'</p><div class="article-cover"><img src="'+a.image+'" alt="" onerror="this.style.display=\\'none\\';this.parentElement.classList.add(\\'image-placeholder\\')"></div><div class="article-body">'+body.map(p=>'<p>'+escapeHtml(p)+'</p>').join('')+'</div></article>';
+  return '<article class="shell article-page"><div class="detail-crumb"><a href="#/journal">'+t('article.back')+'</a> / '+escapeHtml(category)+'</div><div class="kicker eyebrow">'+escapeHtml(category)+'</div><h1 class="display">'+escapeHtml(title)+'</h1><p class="article-lead">'+escapeHtml(excerpt)+'</p><div class="article-cover"><img src="'+a.image+'" alt="" onerror="this.style.display=\'none\';this.parentElement.classList.add(\'image-placeholder\')"></div><div class="article-body">'+body.map(p=>'<p>'+escapeHtml(p)+'</p>').join('')+'</div></article>';
 }
 function servicePage(key){
   const name=t('service.'+key), desc=t('service.'+key+'Text');
