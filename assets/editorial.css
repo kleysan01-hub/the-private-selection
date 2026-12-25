@@ -120,3 +120,16 @@ body{font-size:14px;line-height:1.7}
  .collection-grid{grid-template-columns:1fr}
  .property-card:nth-child(4n) .property-image,.property-card:nth-child(4n+1) .property-image,.property-image{aspect-ratio:1.12}
 }
+
+
+/* Real property image galleries */
+.property-gallery{padding:12px 0 76px}
+.property-gallery>.eyebrow{margin-bottom:18px;color:var(--olive-dark)}
+.property-gallery-grid{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:repeat(2,minmax(180px,25vw));gap:12px}
+.property-gallery-grid img{display:block;width:100%;height:100%;min-height:0;object-fit:cover;background:var(--paper-deep)}
+.property-gallery-grid img:first-child{grid-row:span 2}
+@media(max-width:760px){
+ .property-gallery{padding:0 0 52px}
+ .property-gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,34vw);gap:8px}
+ .property-gallery-grid img:first-child{grid-column:span 2;grid-row:auto}
+}
