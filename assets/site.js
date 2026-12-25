@@ -102,33 +102,57 @@ const properties = [
 
 const articles = [
   {
-    slug:'a-different-pace-of-dubai', category:'Places & perspective', title:'A different pace of Dubai',
-    excerpt:'The city is often described through its skyline. The places we remember are usually quieter.',
+    slug:'start-with-the-neighbourhood',
+    category:'Dubai neighbourhoods',categoryRu:'Районы Дубая',
+    title:'Start with the neighbourhood',titleRu:'Начните с района',
+    excerpt:'A property can look right in photographs. The area determines how it fits into everyday life.',
+    excerptRu:'На фотографиях дом может выглядеть идеально. Но именно район определяет, насколько он подходит для повседневной жизни.',
     image:images.edenHouse,
     body:[
-      'There is more than one way to experience Dubai. Beyond the familiar landmarks, the city is made up of distinct neighbourhoods, each with its own pace, scale and sense of privacy.',
-      'Some people are drawn to the energy of the waterfront. Others want the calm of a green residential community, a garden that feels removed from the city, or a home where the view becomes part of the daily rhythm.',
-      'The right address is rarely just a pin on a map. It is the setting for the life someone wants to lead.'
+      'Before comparing floor plans, think about the routines the location needs to support: the daily journey, school runs, access to shops, time outdoors and how the neighbourhood feels at different hours.',
+      'A viewing can tell you whether a home works. Spending time in the surrounding area helps you understand whether the address does.',
+      'There is no universal best neighbourhood. The useful question is whether it fits the way you actually live.'
+    ],
+    bodyRu:[
+      'Прежде чем сравнивать планировки, подумайте о повседневных маршрутах: дороге на работу, школе, магазинах, прогулках и о том, как район ощущается в разное время дня.',
+      'Просмотр помогает понять, подходит ли сам дом. Время, проведённое рядом, позволяет оценить, подходит ли вам адрес.',
+      'Не существует универсально лучшего района. Важно понять, насколько он соответствует вашему образу жизни.'
     ]
   },
   {
-    slug:'what-makes-a-home-feel-right', category:'The art of living', title:'What makes a home feel right?',
-    excerpt:'A considered home is not defined by square footage alone. It is the way the details come together.',
+    slug:'look-beyond-the-finish',
+    category:'Property viewings',categoryRu:'Просмотр недвижимости',
+    title:'Look beyond the finish',titleRu:'Смотрите глубже отделки',
+    excerpt:'Look past the staging. Layout, light, noise and storage tell you more about how a home works.',
+    excerptRu:'Не ограничивайтесь интерьером на фотографиях. Планировка, свет, шум и места хранения лучше показывают, насколько дом удобен.',
     image:images.fairways,
     body:[
-      'A home can impress at first glance and still feel unfamiliar. The places that stay with us tend to reveal themselves slowly: the way light moves through a room, the relationship between inside and outside, the quiet of a private corner.',
-      'Architecture, materials and proportion matter. So do the less visible things: the arrival, the orientation, the rhythm of the rooms and how a home supports everyday life.',
-      'Our role is to look beyond the first photograph and help clients understand how a property might feel to live in.'
+      'Fresh finishes and carefully arranged furniture can make a strong first impression. They do not tell you everything about how a home functions.',
+      'Look at the direction of natural light, the relationship between rooms, storage, privacy and the practical route from the entrance to the spaces you use most.',
+      'If possible, visit at a different time of day. Notice the noise around the building and what the view is likely to look like when you are at home, not just when the photographer is there.'
+    ],
+    bodyRu:[
+      'Свежая отделка и тщательно расставленная мебель производят впечатление. Но по ним нельзя понять всё о том, насколько дом удобен в повседневной жизни.',
+      'Обратите внимание на естественное освещение, связь между комнатами, места хранения, приватность и маршрут от входа к помещениям, которыми вы пользуетесь чаще всего.',
+      'По возможности посетите объект в другое время дня. Оцените уровень шума вокруг здания и вид из окна в обычной жизни, а не только на фотографиях.'
     ]
   },
   {
-    slug:'the-value-of-a-view', category:'Property notes', title:'The value of a view',
-    excerpt:'A view changes with the light, the season and the hour. It can shape the character of a residence.',
+    slug:'questions-before-an-offer',
+    category:'Buying property',categoryRu:'Покупка недвижимости',
+    title:'Questions before you make an offer',titleRu:'Что уточнить перед предложением',
+    excerpt:'The asking price is only one part of the decision. Understand the costs, documents and timing before moving forward.',
+    excerptRu:'Цена предложения — лишь часть решения. До следующего шага важно разобраться в расходах, документах и сроках.',
     image:images.sixSenses,
     body:[
-      'A view is more than a line in a property description. It changes the atmosphere of a room and often determines how a home is experienced throughout the day.',
-      'When considering a view, it is worth understanding its orientation, what sits beyond it and whether it is likely to remain open. A beautiful outlook should be considered alongside the plan, the privacy and the wider setting.',
-      'The best choice is the one that feels right in person, not only in a photograph.'
+      'Before making an offer, ask for a clear breakdown of the costs that sit around the purchase price. Confirm service charges, transfer-related costs and any other fees with the relevant professionals.',
+      'Check the ownership details, the property’s current status and the documents that apply to the specific transaction. A listing description is not a substitute for verification.',
+      'A considered decision leaves room for questions. If something is unclear, pause and have it confirmed in writing before proceeding.'
+    ],
+    bodyRu:[
+      'Перед тем как сделать предложение, запросите понятную разбивку расходов помимо стоимости объекта. Сервисные сборы, расходы на оформление и другие платежи необходимо уточнить у профильных специалистов.',
+      'Проверьте сведения о собственнике, текущий статус объекта и документы, относящиеся именно к этой сделке. Описание в объявлении не заменяет проверку.',
+      'Взвешенное решение предполагает возможность задать вопросы. Если что-то непонятно, остановитесь и получите письменное подтверждение до следующего шага.'
     ]
   }
 ];
@@ -136,18 +160,18 @@ const articles = [
 const copy = {
   en:{
     'nav.collection':'The collection','nav.journal':'Journal','nav.services':'Services','nav.about':'Our approach','nav.brokers':'For brokers ↗',
-    'hero.kicker':'Dubai · A considered collection','hero.title':'A place to belong.<br><em>A life to shape.</em>',
-    'hero.description':'Private homes, thoughtful advice and a more personal view of Dubai.',
-    'hero.cta':'Explore selected homes','hero.caption':'Fairways Villa · Dubai Hills Estate',
-    'intro.kicker':'The Private Selection','intro.title':'A more personal way to find your place in Dubai.',
-    'intro.text':'We bring together a considered collection of homes and a close understanding of the city. The search is personal; the advice should be too.',
-    'intro.link':'Discover our approach','selected.kicker':'The collection','selected.title':'Homes with a point of view.','selected.note':'A small selection of residences we believe are worth a closer look. Each has its own character, setting and story.',
+    'hero.kicker':'Dubai · A considered collection','hero.title':'A considered collection<br><em>of homes in Dubai.</em>',
+    'hero.description':'Selected residences, local knowledge and clear advice from the first conversation to the viewing.',
+    'hero.cta':'Explore the collection','hero.caption':'Fairways Villa · Dubai Hills Estate',
+    'intro.kicker':'The Private Selection','intro.title':'The right address starts with the right questions.',
+    'intro.text':'We take time to understand what matters to you, then look beyond the photographs: at the location, the layout and the details that shape everyday life.',
+    'intro.link':'Discover our approach','selected.kicker':'The collection','selected.title':'A selection worth a closer look.','selected.note':'A small number of residences, considered individually. Ask us about the details, current availability and viewings.',
     'featured.label':'In focus','view.property':'View residence','view.collection':'Explore the collection',
     'portfolio.kicker':'For our professional partners','portfolio.title':'A wider view of our available stock.','portfolio.text':'Our full, live availability is maintained separately for brokers and professional partners.','portfolio.link':'Open broker stock',
-    'journal.kicker':'The journal','journal.title':'Notes on living well in Dubai.','journal.note':'Places, architecture and the details that make a home feel like your own.','journal.all':'Explore the journal','journal.read':'Read the story',
-    'services.kicker':'Beyond the address','services.title':'A little more than property.','services.text':'A considered home often calls for more than a search. We bring the right expertise around the decisions that follow.','service.property':'Property','service.propertyText':'Buying, selling and leasing, with a clear view of the market and a personal approach.','service.interior':'Interior','service.interiorText':'Thoughtful spaces, considered finishes and the people who bring a home together.','service.mortgage':'Mortgage','service.mortgageText':'Guidance through financing options and the steps towards ownership.','service.insurance':'Insurance','service.insuranceText':'A more informed approach to protecting your property and the things within it.',
-    'about.kicker':'Our approach','about.title':'Good property advice begins with listening.','about.text':'We believe the right home is found through attention, trust and an understanding of what matters to each person. Our work is deliberately personal: considered recommendations, clear conversations and care beyond the viewing.',
-    'contact.kicker':'A conversation, not a formality','contact.title':'Tell us what you have in mind.','contact.text':'Whether you are looking for a home, considering a sale or simply getting to know the market, we would be glad to hear from you.','contact.name':'Your name','contact.email':'Email address','contact.interest':'I am interested in','contact.message':'A little about what you are looking for','contact.submit':'Prepare enquiry','contact.note':'This preview form is not connected to an inbox yet. Contact details will be added before launch.',
+    'journal.kicker':'The journal','journal.title':'Notes from the city.','journal.note':'Straightforward observations on homes, neighbourhoods and the details worth noticing.','journal.all':'Explore the journal','journal.read':'Read the story',
+    'services.kicker':'Beyond the address','services.title':'Advice beyond the search.','services.text':'From the first shortlist to the decisions that follow, we help bring the right expertise into the conversation.','service.property':'Property','service.propertyText':'Buying, selling and leasing, with a clear view of the market and a personal approach.','service.interior':'Interior','service.interiorText':'Thoughtful spaces, considered finishes and the people who bring a home together.','service.mortgage':'Mortgage','service.mortgageText':'Guidance through financing options and the steps towards ownership.','service.insurance':'Insurance','service.insuranceText':'A more informed approach to protecting your property and the things within it.',
+    'about.kicker':'Our approach','about.title':'A good decision starts with a clear conversation.','about.text':'We take time to understand what you need, explain what we know and be clear about what still needs checking. Our role is to make the process easier to navigate, not to rush it.',
+    'contact.kicker':'Start with a conversation','contact.title':'What are you looking for?','contact.text':'Tell us a little about the property, area or next step you have in mind. We will come back with the information we can confirm.','contact.name':'Your name','contact.email':'Email address','contact.interest':'I am interested in','contact.message':'A little about what you are looking for','contact.submit':'Prepare enquiry','contact.note':'This preview form is not connected to an inbox yet. Contact details will be added before launch.',
     'footer.note':'A more personal perspective on property in Dubai.','footer.disclaimer':'Availability and pricing are subject to confirmation.','footer.top':'Back to top ↑',
     'collection.title':'The collection','collection.text':'A considered selection of homes across Dubai. Search by name, neighbourhood or property type.','collection.search':'Search the collection','collection.all':'All homes','collection.villas':'Villas','collection.apartments':'Apartments','collection.duplex':'Duplex','collection.results':'residences',
     'detail.back':'Back to the collection','detail.overview':'The residence','detail.features':'Details to know','detail.media':'Property materials','detail.mediaLink':'View property materials ↗','detail.brochure':'Download brochure ↗','detail.floorplan':'View floor plan ↗','detail.map':'Explore the location ↗','detail.enquire':'Enquire about this residence','detail.disclaimer':'Availability, specifications and pricing should be reconfirmed with The Private Selection before any decision.',
@@ -156,19 +180,19 @@ const copy = {
   },
   ru:{
     'nav.collection':'Коллекция','nav.journal':'Журнал','nav.services':'Услуги','nav.about':'Наш подход','nav.brokers':'Брокерам ↗',
-    'hero.kicker':'Дубай · Избранная коллекция','hero.title':'Место, которое станет <em>вашим.</em>',
-    'hero.description':'Частные резиденции, внимательный подход и личный взгляд на недвижимость Дубая.',
-    'hero.cta':'Смотреть избранные объекты','hero.caption':'Fairways Villa · Dubai Hills Estate',
-    'intro.kicker':'The Private Selection','intro.title':'Более личный подход к поиску своего места в Дубае.',
-    'intro.text':'Мы собираем продуманную коллекцию недвижимости и хорошо знаем город. Поиск должен быть личным — и рекомендации тоже.',
-    'intro.link':'Наш подход','selected.kicker':'Коллекция','selected.title':'Дома с собственным характером.','selected.note':'Небольшая подборка резиденций, которые заслуживают особого внимания. У каждого объекта свой характер, окружение и история.',
+    'hero.kicker':'Дубай · Избранная коллекция','hero.title':'Избранная коллекция<br><em>недвижимости Дубая.</em>',
+    'hero.description':'Подборка резиденций, знание города и честные рекомендации — от первого разговора до просмотра.',
+    'hero.cta':'Смотреть коллекцию','hero.caption':'Fairways Villa · Dubai Hills Estate',
+    'intro.kicker':'The Private Selection','intro.title':'Поиск правильного адреса начинается с правильных вопросов.',
+    'intro.text':'Мы сначала разбираемся, что важно именно вам, а затем смотрим не только на фотографии: оцениваем район, планировку и детали повседневной жизни.',
+    'intro.link':'Наш подход','selected.kicker':'Коллекция','selected.title':'Объекты, на которые стоит посмотреть внимательнее.','selected.note':'Небольшая подборка резиденций, каждая из которых рассматривается отдельно. Уточняйте детали, актуальное наличие и возможность просмотра.',
     'featured.label':'В центре внимания','view.property':'Подробнее об объекте','view.collection':'Вся коллекция',
     'portfolio.kicker':'Для профессиональных партнёров','portfolio.title':'Более широкая подборка доступных объектов.','portfolio.text':'Полная актуальная база для брокеров и профессиональных партнёров ведётся на отдельной платформе.','portfolio.link':'Открыть каталог для брокеров',
-    'journal.kicker':'Журнал','journal.title':'Заметки о жизни в Дубае.','journal.note':'Места, архитектура и детали, благодаря которым дом становится своим.','journal.all':'Перейти в журнал','journal.read':'Читать статью',
-    'services.kicker':'Больше, чем адрес','services.title':'Немного больше, чем недвижимость.','services.text':'Выбор дома часто требует большего, чем просто поиск. Мы объединяем нужную экспертизу вокруг решений, которые следуют за ним.',
+    'journal.kicker':'Журнал','journal.title':'Заметки о городе.','journal.note':'Практичные наблюдения о недвижимости, районах и деталях, на которые стоит обратить внимание.','journal.all':'Перейти в журнал','journal.read':'Читать статью',
+    'services.kicker':'Больше, чем адрес','services.title':'Помощь не заканчивается поиском.','services.text':'От первого списка вариантов до следующих решений — помогаем подключить нужных специалистов.',
     'service.property':'Недвижимость','service.propertyText':'Покупка, продажа и аренда с пониманием рынка и персональным подходом.','service.interior':'Интерьер','service.interiorText':'Продуманные пространства, материалы и специалисты, которые создают атмосферу дома.','service.mortgage':'Ипотека','service.mortgageText':'Помощь с вариантами финансирования и шагами к приобретению недвижимости.','service.insurance':'Страхование','service.insuranceText':'Осознанный подход к защите недвижимости и имущества.',
-    'about.kicker':'Наш подход','about.title':'Хорошая консультация начинается с умения слушать.','about.text':'Мы верим, что подходящий дом находится благодаря вниманию, доверию и пониманию того, что важно именно человеку. Наша работа строится на личном подходе: точных рекомендациях, честном диалоге и заботе далеко за пределами просмотра.',
-    'contact.kicker':'Разговор без формальностей','contact.title':'Расскажите, что вы ищете.','contact.text':'Ищете дом, планируете продажу или только знакомитесь с рынком — будем рады вашему обращению.','contact.name':'Ваше имя','contact.email':'Электронная почта','contact.interest':'Меня интересует','contact.message':'Расскажите немного о вашем запросе','contact.submit':'Подготовить запрос','contact.note':'Форма в этой версии пока не подключена к почте. Контактные данные добавим перед запуском.',
+    'about.kicker':'Наш подход','about.title':'Хорошее решение начинается с ясного разговора.','about.text':'Мы выясняем, что для вас важно, объясняем то, что знаем, и честно обозначаем, что ещё нужно проверить. Наша задача — помочь разобраться в процессе, а не торопить вас.',
+    'contact.kicker':'Начнём с разговора','contact.title':'Что вы ищете?','contact.text':'Расскажите немного о недвижимости, районе или следующем шаге, который рассматриваете. Мы вернёмся с информацией, которую можем подтвердить.','contact.name':'Ваше имя','contact.email':'Электронная почта','contact.interest':'Меня интересует','contact.message':'Расскажите немного о вашем запросе','contact.submit':'Подготовить запрос','contact.note':'Форма в этой версии пока не подключена к почте. Контактные данные добавим перед запуском.',
     'footer.note':'Более личный взгляд на недвижимость Дубая.','footer.disclaimer':'Наличие и цены необходимо подтвердить.','footer.top':'Наверх ↑',
     'collection.title':'Коллекция','collection.text':'Продуманная подборка домов и резиденций в Дубае. Ищите по названию, району или типу недвижимости.','collection.search':'Поиск по коллекции','collection.all':'Все объекты','collection.villas':'Виллы','collection.apartments':'Апартаменты','collection.duplex':'Дуплексы','collection.results':'объектов',
     'detail.back':'Назад к коллекции','detail.overview':'Об объекте','detail.features':'Особенности','detail.media':'Материалы объекта','detail.mediaLink':'Смотреть материалы ↗','detail.brochure':'Скачать брошюру ↗','detail.floorplan':'Планировка ↗','detail.map':'Посмотреть расположение ↗','detail.enquire':'Запросить информацию','detail.disclaimer':'Перед принятием решения необходимо подтвердить наличие, характеристики и стоимость объекта в The Private Selection.',
@@ -200,12 +224,15 @@ function propertyCard(p){
     '<div class="property-price-row"><span class="property-price">'+escapeHtml(p.price)+'</span><a class="text-link" href="#/property/'+p.slug+'">'+t('view.property')+'</a></div>'+
     '</article>';
 }
+function articleText(a,key){
+  return language==='ru' && a[key+'Ru'] ? a[key+'Ru'] : a[key];
+}
 function articleCard(a,lead){
   return '<article class="journal-card reveal">'+
-    '<a class="journal-image" href="#/journal/'+a.slug+'"><img src="'+a.image+'" alt="" loading="lazy" onerror="this.style.display=\'none\';this.parentElement.classList.add(\'image-placeholder\')"></a>'+
-    '<div class="eyebrow">'+escapeHtml(a.category)+'</div>'+
-    '<h3><a href="#/journal/'+a.slug+'">'+escapeHtml(a.title)+'</a></h3>'+
-    '<p>'+escapeHtml(a.excerpt)+'</p>'+
+    '<a class="journal-image" href="#/journal/'+a.slug+'"><img src="'+a.image+'" alt="" loading="lazy" onerror="this.style.display=\\'none\\';this.parentElement.classList.add(\\'image-placeholder\\')"></a>'+
+    '<div class="eyebrow">'+escapeHtml(articleText(a,'category'))+'</div>'+
+    '<h3><a href="#/journal/'+a.slug+'">'+escapeHtml(articleText(a,'title'))+'</a></h3>'+
+    '<p>'+escapeHtml(articleText(a,'excerpt'))+'</p>'+
     '<a class="text-link" href="#/journal/'+a.slug+'">'+t('journal.read')+'</a>'+
     '</article>';
 }
@@ -269,7 +296,11 @@ function journalPage(){
 function articlePage(slug){
   const a=articles.find(x=>x.slug===slug);
   if(!a)return '<section class="shell page-top"><p>'+t('notfound')+'</p></section>';
-  return '<article class="shell article-page"><div class="detail-crumb"><a href="#/journal">'+t('article.back')+'</a> / '+escapeHtml(a.category)+'</div><div class="kicker eyebrow">'+escapeHtml(a.category)+'</div><h1 class="display">'+escapeHtml(a.title)+'</h1><p class="article-lead">'+escapeHtml(a.excerpt)+'</p><div class="article-cover"><img src="'+a.image+'" alt="" onerror="this.style.display=\'none\';this.parentElement.classList.add(\'image-placeholder\')"></div><div class="article-body">'+a.body.map(p=>'<p>'+escapeHtml(p)+'</p>').join('')+'<blockquote>“A home is not only a place. It is the way a place lets you live.”</blockquote><p>At The Private Selection, we look at the details that make a residence feel considered — and at the wider setting that gives it meaning.</p></div></article>';
+  const category=articleText(a,'category');
+  const title=articleText(a,'title');
+  const excerpt=articleText(a,'excerpt');
+  const body=articleText(a,'body');
+  return '<article class="shell article-page"><div class="detail-crumb"><a href="#/journal">'+t('article.back')+'</a> / '+escapeHtml(category)+'</div><div class="kicker eyebrow">'+escapeHtml(category)+'</div><h1 class="display">'+escapeHtml(title)+'</h1><p class="article-lead">'+escapeHtml(excerpt)+'</p><div class="article-cover"><img src="'+a.image+'" alt="" onerror="this.style.display=\\'none\\';this.parentElement.classList.add(\\'image-placeholder\\')"></div><div class="article-body">'+body.map(p=>'<p>'+escapeHtml(p)+'</p>').join('')+'</div></article>';
 }
 function servicePage(key){
   const name=t('service.'+key), desc=t('service.'+key+'Text');
@@ -318,6 +349,10 @@ function bindPage(){
     else{note.textContent=language==='en'?'The design is ready. The TPS email or WhatsApp destination still needs to be connected before this form can send.':'Дизайн формы готов. Перед запуском нужно подключить почту или WhatsApp TPS.';}
   });
   document.querySelectorAll('[data-scroll-contact]').forEach(link=>link.addEventListener('click',()=>setTimeout(()=>document.getElementById('contact')?.scrollIntoView({behavior:'smooth'}),80)));
+  document.querySelectorAll('[data-scroll-home]').forEach(link=>link.addEventListener('click',()=>{
+    const target=link.dataset.scrollHome;
+    setTimeout(()=>document.getElementById(target)?.scrollIntoView({behavior:'smooth'}),140);
+  }));
 }
 function observeReveal(){
   const items=document.querySelectorAll('.reveal:not(.is-visible)');
